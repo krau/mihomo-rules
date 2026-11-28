@@ -1,33 +1,5 @@
 payload:
-  - DOMAIN,pantanal-sys-cn.allawntech.com
-  - DOMAIN,pantanal-intelli-cn.allawntech.com
-  - DOMAIN,pantanal-svcres-cn.allawnfs.com
-  - DOMAIN,pantanal-sys-cn-test.wanyol.com
-  - DOMAIN,pantanal-intent.wanyol.com
-  - DOMAIN,mdp-usertrace-cn.wanyol.com
-  - DOMAIN,mdp-usertrace-cn.heytapmobi.com
-  - DOMAIN,uc-track-gl.heytapmobi.com
-  - DOMAIN,mdp-usertrace-cn.heytapdownload.com
-  - DOMAIN,usertrace-inter-cn.wanyol.com
-  - DOMAIN,dev-mdp.wanyol.com
-  - DOMAIN,scene-bind-cn.allawntech.com
-  - DOMAIN,screen-report-cn.allawntech.com
-  - DOMAIN,rest-cn-feedback.heytapmobi.com
-  - DOMAIN,static-cn-feedback.heytapmobi.com
-  - DOMAIN,api-audit.heytapmobi.com
-  - DOMAIN,app-sec-cn.heytapmobi.com
-  - DOMAIN,omes-sec.heytapmobi.com
-  - DOMAIN,omkms-sec.heytapmobi.com
-  - DOMAIN,datasec-kmsex-cn.heytapmobi.com
-  - DOMAIN,cubefs-norths3-cn.heytapmobi.com
-  - DOMAIN,euler-saas-cn.heytapmobi.com
-  - DOMAIN,euler-outsidegateway-cn.wanyol.com
-  - DOMAIN,aibrief-dev.wanyol.com
-  - DOMAIN,aibrief-test.wanyol.com
-  - DOMAIN,sport.health.heytapmobi.com
-  - DOMAIN,qosenhancer-train-cn.wanyol.com
-  - DOMAIN,network-module-cn-01.allawntech.com
-  - DOMAIN,pantanal-mock.oppoer.me
+  # === 系统广告与推广 ===
   - DOMAIN,adsfs.heytapimage.com
   - DOMAIN,adsfs.oppomobile.com
   - DOMAIN,adsfs-sdkconfig.heytapimage.com
@@ -36,21 +8,20 @@ payload:
   - DOMAIN,uapi.ads.oppomobile.com
   - DOMAIN,sms.ads.heytapmobi.com
   - DOMAIN,push-ads-cn.heytapmobi.com
+
+  # === 用户行为追踪与遥测上报 ===
+  - DOMAIN,mdp-usertrace-cn.wanyol.com
+  - DOMAIN,mdp-usertrace-cn.heytapmobi.com
+  - DOMAIN,uc-track-gl.heytapmobi.com
+  - DOMAIN,mdp-usertrace-cn.heytapdownload.com
+  - DOMAIN,usertrace-inter-cn.wanyol.com
+  - DOMAIN,dev-mdp.wanyol.com
+  - DOMAIN,screen-report-cn.allawntech.com
+  - DOMAIN,qosenhancer-train-cn.wanyol.com
+
+  # === 第三方统计与运营商终端上报 ===
   - DOMAIN,applog.zijieapi.com
   - DOMAIN,countly.haimacloud.com
   - DOMAIN,a.fxltsbl.com
   - DOMAIN,b.fxltsbl.com
-  - DOMAIN,breeno.apps.coloros.com
-  - DOMAIN,u.bot.heytapmobi.com
-  - DOMAIN,disaster.coloros.com
-  - DOMAIN,newds01.coloros.com
-  - DOMAIN,newds02.coloros.com
-  - DOMAIN,disaster-device-cn.allawntech.com
-  - DOMAIN,i.bot.heytapmobi.com
-  - DOMAIN,bot-lc2-cn.heytapmobi.com
-  - DOMAIN,bot-v3-cn.heytapmobi.com
   - DOMAIN,zzhc.vnet.cn
-  - DOMAIN,i-breenoromtest-cn.wanyol.com
-  - DOMAIN,i-search-cn.heytapmobi.com
-  - DOMAIN,ai-search.heytapmobi.com
-  - DOMAIN,ai-search.heytapimage.com
